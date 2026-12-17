@@ -60,7 +60,7 @@ Python, pandas, scikit-learn, NLTK, Hugging Face Transformers, PyTorch, LIME, Gr
 
 ## Dataset
 
-[Fake and Real News Dataset (ISOT)](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset) by Clément Bisaillon, on Kaggle.
+Source: [Fake and Real News Dataset](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset), by Clément Bisaillon.
 
 ## How to run
 
